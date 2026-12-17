@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>مقالات | عالم الذكاءات</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Cairo',sans-serif;
+direction:rtl;
+background:#f4f4f4;
+}
+
+/* HEADER */
+
+.header-box{
+
+position:absolute;
+
+top:25px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+background:rgba(30,90,40,0.75);
+
+padding:12px 25px;
+
+border-radius:15px;
+
+text-align:center;
+
+backdrop-filter:blur(6px);
+
+color:white;
+
+z-index:1000;
+
+}
+
+.logo{
+font-size:42px;
+margin-bottom:6px;
+}
+
+.logo-green{color:#2ecc71;}
+.logo-red{color:#e74c3c;}
+
+nav a{
+
+color:white;
+
+margin:10px;
+
+text-decoration:none;
+
+font-size:18px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+nav a:hover{
+color:#f1c40f;
+transform:scale(1.1);
+}
+
+/* HERO */
+
+.hero{
+
+background-image:url("images/home1.jpeg");
+
+background-size:cover;
+
+background-position:center;
+
+height:350px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+color:white;
+
+font-size:40px;
+
+}
+
+/* ARTICLE */
+
+.article-section{
+
+padding:80px 20px;
+
+display:flex;
+
+justify-content:center;
+
+}
+
+.article{
+
+background:white;
+
+max-width:800px;
+
+padding:40px;
+
+border-radius:15px;
+
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+
+font-size:20px;
+
+line-height:1.9;
+
+}
+
+.article h2{
+
+text-align:center;
+
+margin-bottom:30px;
+
+color:#2c3e50;
+
+}
+
+/* FOOTER */
+
+footer{
+
+background:#2c3e50;
+
+color:white;
+
+text-align:center;
+
+padding:20px;
+
+}
+
+
+/* MOBILE & TABLET */
+
+@media (max-width:900px){
+
+.header-box{
+top:15px;
+width:calc(100% - 30px);
+max-width:480px;
+box-sizing:border-box;
+padding:10px 12px;
+}
+
+.logo{
+font-size:30px;
+margin:0;
+}
+
+nav a{
+display:inline-block;
+font-size:16px;
+margin:4px 8px;
+}
+
+.hero{
+height:auto;
+min-height:230px;
+box-sizing:border-box;
+padding:185px 15px 25px;
+font-size:30px;
+text-align:center;
+text-shadow:0 2px 8px rgba(0,0,0,0.7);
+}
+
+.article-section{
+padding:35px 15px;
+}
+
+.article{
+padding:10px 20px;
+font-size:18px;
+}
+
+.article h2{
+margin-bottom:10px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header class="header-box">
+
+<h1 class="logo">
+
+<span class="logo-green">عالم</span>
+<span class="logo-red">الذكاءات</span>
+
+</h1>
+
+<nav>
+
+<a href="index.html">الرئيسية</a>
+<a href="index.html#types">أنواع الذكاء</a>
+<a href="articles.html">مقالات</a>
+<a>عن الموقع</a>
+<a>تواصل</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+مقالات تعليمية
+
+</section>
+
+<section class="article-section">
+
+<div class="article">
+
+<h2>موقع عالم الذكاءات</h2>
+
+<p>
+يهدف موقع عالم الذكاءات إلى تنمية قدرات الأطفال من خلال التعرف على أنواع الذكاءات المختلفة،
+مثل الذكاء اللغوي، والذكاء المنطقي/الرياضي، والذكاء الموسيقي،
+والذكاء الطبيعي، والذكاء الاجتماعي.
+نسعى إلى تقديم محتوى تعليمي ممتع يساعد الطفل على اكتشاف قدراته
+وتنميتها بطريقة شيقة ومبتكرة.
+</p>
+
+<p>
+يقدم الموقع مجموعة متنوعة من الوسائل التعليمية الحديثة،
+مثل الألعاب الإلكترونية التعليمية، والقصص الرقمية،
+والفيديوهات التعليمية، والكتب الإلكترونية،
+بالإضافة إلى أسئلة تفاعلية،
+وذلك لدعم التعلم بطريقة ممتعة تناسب مرحلة الطفولة المبكرة.
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Developed by Maleka Khaled</p>
+
+</footer>
+
+</body>
+</html>

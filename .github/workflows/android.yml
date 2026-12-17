@@ -1,0 +1,35 @@
+name: Build Android APK
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "android/**"
+      - ".github/workflows/android.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: android
+
+      - name: Build
+        run: bash android/build.sh
+
+      - name: Publish to Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          APK=android/build/alam-al-zakaat.apk
+          if gh release view apk >/dev/null 2>&1; then
+            gh release upload apk "$APK" --clobber
+          else
+            gh release create apk "$APK" --latest --title "Android APK" --notes "Android app for the website. Needs Android 7.0 or newer and an internet connection."
+          fi

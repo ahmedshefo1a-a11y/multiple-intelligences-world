@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>أنواع الذكاء | عالم الذكاءات</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Cairo',sans-serif;
+direction:rtl;
+background:#f4f4f4;
+}
+
+/* HEADER */
+
+.header-box{
+position:absolute;
+top:25px;
+left:50%;
+transform:translateX(-50%);
+background:rgba(30,90,40,0.75);
+padding:12px 25px;
+border-radius:15px;
+text-align:center;
+backdrop-filter:blur(6px);
+color:white;
+z-index:1000;
+}
+
+.logo{
+font-size:42px;
+margin-bottom:6px;
+}
+
+.logo-green{color:#2ecc71;}
+.logo-red{color:#e74c3c;}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+}
+
+nav a:hover{
+color:#f1c40f;
+transform:scale(1.1);
+}
+
+/* HERO */
+
+.hero{
+background-image:url("images/home1.jpeg");
+background-size:cover;
+background-position:center;
+height:350px;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+font-size:40px;
+}
+
+/* TYPES SECTION */
+
+.types-section{
+padding:80px 20px;
+display:flex;
+justify-content:center;
+}
+
+.types-container{
+display:flex;
+flex-wrap:wrap;
+gap:30px;
+justify-content:center;
+max-width:1000px;
+}
+
+/* CARD */
+
+.type-card{
+position:relative;
+background:white;
+padding:10px;
+border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+transition:0.3s;
+cursor:pointer;
+overflow:hidden;
+}
+
+.type-card img{
+width:300px;
+border-radius:15px;
+display:block;
+}
+
+.type-card:hover{
+transform:scale(1.05);
+}
+
+/* OVERLAY */
+
+.overlay{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.5);
+display:flex;
+justify-content:center;
+align-items:center;
+opacity:0;
+transition:0.3s;
+}
+
+.type-card:hover .overlay{
+opacity:1;
+}
+
+/* BUTTON */
+
+.overlay button{
+background:#f39c12;
+color:white;
+border:none;
+padding:10px 22px;
+font-size:16px;
+border-radius:10px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.overlay button:hover{
+background:#e67e22;
+}
+
+.type-card h3{
+text-align:center;
+margin:15px 0;
+color:#2c3e50;
+}
+
+/* FOOTER */
+
+footer{
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+
+/* MOBILE & TABLET */
+
+@media (max-width:900px){
+
+.header-box{
+top:15px;
+width:calc(100% - 30px);
+max-width:480px;
+box-sizing:border-box;
+padding:10px 12px;
+}
+
+.logo{
+font-size:30px;
+margin:0;
+}
+
+nav a{
+display:inline-block;
+font-size:16px;
+margin:4px 8px;
+}
+
+.hero{
+height:auto;
+min-height:230px;
+box-sizing:border-box;
+padding:185px 15px 25px;
+font-size:30px;
+text-align:center;
+text-shadow:0 2px 8px rgba(0,0,0,0.7);
+}
+
+.types-section{
+padding:35px 15px;
+}
+
+.type-card img{
+max-width:100%;
+}
+
+}
+
+/* TOUCH SCREENS: show the start button without hover */
+
+@media (hover:none){
+
+.type-card{
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.type-card .overlay{
+order:2;
+position:static;
+height:auto;
+opacity:1;
+background:none;
+padding-bottom:10px;
+}
+
+.type-card h3{
+margin:12px 0 8px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header class="header-box">
+
+<h1 class="logo">
+<span class="logo-green">عالم</span>
+<span class="logo-red">الذكاءات</span>
+</h1>
+
+<nav>
+<a href="index.html">الرئيسية</a>
+<a href="types.html">أنواع الذكاء</a>
+<a href="articles.html">مقالات</a>
+<a>عن الموقع</a>
+<a>تواصل</a>
+</nav>
+
+</header>
+
+<section class="hero">
+أنواع الذكاءات
+</section>
+
+<section class="types-section">
+
+<div class="types-container">
+
+<div class="type-card">
+
+<img src="images/music.jpeg">
+
+<div class="overlay">
+<a href="music.html">
+<button>ابدأ</button>
+</a>
+</div>
+
+<h3>الذكاء الموسيقي</h3>
+
+</div>
+
+<div class="type-card">
+
+<img src="images/logic.jpeg">
+
+<div class="overlay">
+<a href="logic.html">
+<button>ابدأ</button>
+</a>
+</div>
+
+<h3>الذكاء المنطقي الرياضي</h3>
+
+</div>
+
+<div class="type-card">
+
+<img src="images/social.jpeg">
+
+<div class="overlay">
+<a href="social.html">
+<button>ابدأ</button>
+</a>
+</div>
+
+<h3>الذكاء الاجتماعي</h3>
+
+</div>
+
+<div class="type-card">
+
+<img src="images/language.jpeg">
+
+<div class="overlay">
+<a href="language.html">
+<button>ابدأ</button>
+</a>
+</div>
+
+<h3>الذكاء اللغوي</h3>
+
+</div>
+
+<div class="type-card">
+
+<img src="images/nature.jpeg">
+
+<div class="overlay">
+<a href="nature.html">
+<button>ابدأ</button>
+</a>
+</div>
+
+<h3>الذكاء الطبيعي</h3>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>Developed by Maleka Khaled</p>
+</footer>
+
+</body>
+</html>

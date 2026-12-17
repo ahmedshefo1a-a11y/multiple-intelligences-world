@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>عالم الذكاءات</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Cairo',sans-serif;
+direction:rtl;
+}
+
+/* HEADER BOX */
+
+.header-box{
+
+position:absolute;
+
+top:25px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+background:rgba(30,90,40,0.75);
+
+padding:12px 25px;
+
+border-radius:15px;
+
+text-align:center;
+
+backdrop-filter:blur(6px);
+
+color:white;
+
+z-index:1000;
+
+}
+
+/* LOGO */
+
+.logo{
+
+font-size:42px;
+
+margin:0 0 6px 0;
+
+}
+
+.logo-green{
+color:#2ecc71;
+}
+
+.logo-red{
+color:#e74c3c;
+}
+
+/* NAV */
+
+nav a{
+
+color:white;
+
+margin:10px;
+
+text-decoration:none;
+
+font-size:18px;
+
+display:inline-block;
+
+transition:0.3s;
+
+cursor:pointer;
+
+}
+
+nav a:hover{
+
+color:#f1c40f;
+
+transform:translateY(-3px) scale(1.1);
+
+}
+
+/* HERO */
+
+.hero{
+
+background-image:url("images/home1.jpeg");
+
+background-size:cover;
+
+background-position:center;
+
+background-repeat:no-repeat;
+
+height:100vh;
+
+position:relative;
+
+text-align:center;
+
+color:white;
+
+}
+
+/* ANIMATION */
+
+@keyframes slideRight{
+
+0%{
+opacity:0;
+margin-left:-200px;
+}
+
+100%{
+opacity:1;
+margin-left:0;
+}
+
+}
+
+/* SUBTITLE */
+
+.subtitle{
+
+position:absolute;
+
+top:260px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+background:#f1c40f;
+
+padding:12px 40px;
+
+border-radius:40px;
+
+font-size:26px;
+
+animation:slideRight 1.5s ease;
+
+}
+
+/* BUTTON */
+
+.hero button{
+
+position:absolute;
+
+top:380px; /* نزلناه لتحت قليلاً */
+
+left:50%;
+
+transform:translateX(-50%);
+
+padding:12px 35px;
+
+background:#f39c12;
+
+border:none;
+
+color:white;
+
+font-size:20px;
+
+border-radius:8px;
+
+cursor:pointer;
+
+animation:slideRight 2s ease;
+
+transition:0.3s;
+
+}
+
+/* BUTTON HOVER */
+
+.hero button:hover{
+
+transform:translateX(-50%) scale(1.1);
+
+box-shadow:0 6px 15px rgba(0,0,0,0.4);
+
+background:#e67e22;
+
+}
+
+/* BEAR MESSAGE */
+
+.bear-bubble{
+
+position:absolute;
+
+right:60px;
+
+bottom:220px;
+
+background:white;
+
+color:#2c3e50;
+
+padding:10px 15px;
+
+border-radius:15px;
+
+font-size:18px;
+
+box-shadow:0 4px 10px rgba(0,0,0,.2);
+
+animation:slideRight 2.5s ease;
+
+}
+
+.bear-bubble::after{
+
+content:"";
+
+position:absolute;
+
+bottom:-15px;
+
+right:30px;
+
+border-width:12px;
+
+border-style:solid;
+
+border-color:white transparent transparent transparent;
+
+}
+
+/* VIDEO */
+
+.video-section{
+
+text-align:center;
+
+padding:70px;
+
+background:#f4f4f4;
+
+}
+
+.video-section video{
+
+width:70%;
+
+border-radius:15px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+
+}
+
+/* CARDS */
+
+.cards{
+
+display:flex;
+
+justify-content:center;
+
+gap:40px;
+
+padding:80px;
+
+flex-wrap:wrap;
+
+}
+
+/* CARD */
+
+.card{
+
+width:250px;
+
+height:180px;
+
+background:white;
+
+border-radius:10px;
+
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+position:relative;
+
+overflow:hidden;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 15px 30px rgba(0,0,0,0.25);
+
+}
+
+/* OVERLAY */
+
+.overlay{
+
+position:absolute;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,0.5);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+opacity:0;
+
+transition:.3s;
+
+}
+
+.card:hover .overlay{
+
+opacity:1;
+
+}
+
+/* PLAY BUTTON */
+
+.play-btn{
+
+padding:8px 16px;
+
+background:#f39c12;
+
+border:none;
+
+color:white;
+
+font-size:13px;
+
+border-radius:5px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.play-btn:hover{
+
+background:#e67e22;
+
+transform:scale(1.05);
+
+}
+
+/* FOOTER */
+
+footer{
+
+background:#2c3e50;
+
+color:white;
+
+text-align:center;
+
+padding:20px;
+
+}
+
+.games{
+padding:60px;
+text-align:center;
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+gap:30px;
+justify-content:center;
+}
+
+.card{
+position:relative;
+width:280px;
+border-radius:20px;
+overflow:hidden;
+cursor:pointer;
+transition:transform 0.4s;
+}
+
+.card img{
+width:100%;
+display:block;
+border-radius:20px;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.overlay{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.4);
+display:flex;
+align-items:center;
+justify-content:center;
+opacity:0;
+transition:0.3s;
+}
+
+.card:hover .overlay{
+opacity:1;
+}
+
+.overlay button{
+background:#f39c12;
+color:white;
+border:none;
+padding:12px 25px;
+font-size:16px;
+border-radius:10px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.overlay button:hover{
+background:#e67e22;
+}
+
+
+/* MOBILE & TABLET */
+
+@media (max-width:900px){
+
+.header-box{
+top:15px;
+width:calc(100% - 30px);
+max-width:480px;
+box-sizing:border-box;
+padding:10px 12px;
+}
+
+.logo{
+font-size:30px;
+margin:0;
+}
+
+nav a{
+font-size:16px;
+margin:4px 8px;
+}
+
+.hero{
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:18px;
+height:auto;
+min-height:100vh;
+box-sizing:border-box;
+padding:190px 15px 40px;
+}
+
+.subtitle{
+position:static;
+transform:none;
+margin:0;
+padding:10px 24px;
+font-size:20px;
+}
+
+.hero button{
+position:static;
+transform:none;
+padding:12px 30px;
+font-size:18px;
+}
+
+.hero button:hover{
+transform:scale(1.05);
+}
+
+.bear-bubble{
+right:20px;
+bottom:200px;
+font-size:16px;
+}
+
+.video-section{
+padding:40px 15px;
+}
+
+.video-section video{
+width:100%;
+max-width:640px;
+}
+
+.games{
+padding:40px 15px;
+}
+
+.cards{
+padding:0;
+gap:24px;
+}
+
+}
+
+/* SMALL PHONES */
+
+@media (max-width:360px){
+
+.subtitle{
+font-size:17px;
+padding:10px 16px;
+}
+
+}
+
+/* TOUCH SCREENS: show the play button without hover */
+
+@media (hover:none){
+
+.overlay{
+opacity:1;
+background:none;
+align-items:flex-end;
+justify-content:flex-end;
+padding:10px;
+box-sizing:border-box;
+}
+
+.overlay .play-btn{
+padding:8px 14px;
+font-size:14px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header class="header-box">
+
+<h1 class="logo">
+
+<span class="logo-green">عالم</span>
+
+<span class="logo-red">الذكاءات</span>
+
+</h1>
+
+<nav>
+
+<a onclick="scrollTopPage()">الرئيسية</a>
+
+<a href="types.html">أنواع الذكاء</a>
+
+<a href="articles.html">مقالات</a>
+
+<a>عن الموقع</a>
+
+<a>تواصل</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<p class="subtitle">
+
+⭐ هيا نكتشف عالم الذكاءات !
+
+</p>
+
+<button onclick="goToTypes()">
+
+اختر وابدأ اللعب
+
+</button>
+
+<div class="bear-bubble">
+
+يلا نلعب <br> ونكتشف !
+
+</div>
+
+</section>
+
+<section class="video-section">
+
+<h2>شاهد الفيديو التعريفي</h2>
+
+<video controls>
+
+<source src="videos/video.mp4" type="video/mp4">
+
+</video>
+
+</section>
+
+<section class="games" id="types">
+
+<div class="cards">
+
+<div class="card">
+<img src="images/social.jpeg">
+<div class="overlay">
+<a href="social.html">
+<button class="play-btn">ابدأ اللعبة</button>
+</a>
+</div>
+</div>
+
+<div class="card">
+<img src="images/logic.jpeg">
+<div class="overlay">
+<a href="logic.html">
+<button class="play-btn">ابدأ اللعبة</button>
+</a>
+</div>
+</div>
+
+<div class="card">
+<img src="images/music.jpeg">
+<div class="overlay">
+<a href="music.html">
+<button class="play-btn">ابدأ اللعبة</button>
+</a>
+</div>
+</div>
+
+<div class="card">
+<img src="images/nature.jpeg">
+<div class="overlay">
+<a href="nature.html">
+<button class="play-btn">ابدأ اللعبة</button>
+</a>
+</div>
+</div>
+
+<div class="card">
+<img src="images/language.jpeg">
+<div class="overlay">
+<a href="language.html">
+<button class="play-btn">ابدأ اللعبة</button>
+</a>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Developed by Maleka Khaled</p>
+
+</footer>
+
+<script>
+
+function goToTypes(){
+
+document.getElementById("types").scrollIntoView({
+
+behavior:"smooth"
+
+});
+
+}
+
+function scrollTopPage(){
+
+window.scrollTo({
+
+top:0,
+
+behavior:"smooth"
+
+});
+
+}
+
+window.onload=function(){
+
+window.scrollTo(0,0);
+
+};
+
+</script>
+
+</body>
+</html>
